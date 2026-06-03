@@ -1,0 +1,14 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+lookup ReplaceSeven {
+    substitute seven by eight;
+} ReplaceSeven;
+
+lookup Replace67 {
+    substitute six seven' lookup ReplaceSeven;
+} Replace67;
+
+feature calt {
+    lookup Replace67;
+} calt;

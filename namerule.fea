@@ -1,0 +1,20 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+
+lookup g_to_k {
+    sub g by k;
+    sub G by K;
+} g_to_k;
+
+lookup n_to_l { sub n by l; } n_to_l;
+lookup dalf_to_i { sub d a l f by i; } dalf_to_i;
+
+feature calt {
+    sub [g G]'    lookup g_to_k
+        a'
+        n'        lookup n_to_l
+        d'        lookup dalf_to_i
+        a'
+        l'
+        f';
+} calt;
